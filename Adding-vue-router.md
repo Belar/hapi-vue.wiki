@@ -67,6 +67,8 @@ const h2o2 = require('h2o2');
 Then replace original, wildcard route, which is only serving `index.html`,
 
 ```
+// app.js
+
     server.route({
       method: 'GET',
       path: '/{path*}',
