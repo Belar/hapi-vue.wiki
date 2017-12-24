@@ -72,8 +72,8 @@ Then replace original, wildcard route, which is only serving `index.html`,
     server.route({
       method: 'GET',
       path: '/{path*}',
-      handler: function (request, reply) {
-        reply.file('./public/index.html');
+      handler: {
+        file'./public/index.html'
       }
     });
 ```
@@ -96,8 +96,8 @@ to new option, that will proxy requests:
     server.route({
       method: 'GET',
       path: '/{path*}',
-      handler: function (request, reply) {
-        reply.file('./public/index.html');
+      handler: {
+        file: './public/index.html'
       }
     });
   }
